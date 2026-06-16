@@ -1,0 +1,25 @@
+{"Quiz":[
+	[
+		{"Question":"What is the chemical symbol for water?", "Answer": ["H2O","O2","CO2","HO"], "Correct": 0},
+		{"Question":"What planet is known as the Red Planet?", "Answer": ["Earth","Venus","Mars","Jupiter"], "Correct": 2},
+		{"Question":"What gas do plants absorb for photosynthesis?", "Answer": ["Oxygen","Nitrogen","Carbon Dioxide","Hydrogen"], "Correct": 2},
+		{"Question":"What force keeps us on the ground?", "Answer": ["Magnetism","Friction","Gravity","Pressure"], "Correct": 2},
+		{"Question":"What organ pumps blood in the human body?", "Answer": ["Brain","Liver","Heart","Lungs"], "Correct": 2}
+	],
+
+	[
+		{"Question":"What part of the cell contains DNA?", "Answer": ["Cytoplasm","Nucleus","Cell wall","Ribosome"], "Correct": 1},
+		{"Question":"What is the main gas in Earth's atmosphere?", "Answer": ["Oxygen","Carbon Dioxide","Nitrogen","Hydrogen"], "Correct": 2},
+		{"Question":"What is H2SO4 commonly known as?", "Answer": ["Hydrochloric acid","Sulfuric acid","Nitric acid","Water"], "Correct": 1},
+		{"Question":"What organ filters blood in the human body?", "Answer": ["Heart","Kidney","Lungs","Stomach"], "Correct": 1},
+		{"Question":"What is the speed of light approximately?", "Answer": ["300,000 km/s","150,000 km/s","3,000 km/s","30,000 km/s"], "Correct": 0}
+	],
+
+	[
+		{"Question":"What is Newton's First Law about?", "Answer": ["Energy conservation","Motion and inertia","Electricity","Heat transfer"], "Correct": 1},
+		{"Question":"What particle has a negative charge?", "Answer": ["Proton","Neutron","Electron","Photon"], "Correct": 2},
+		{"Question":"What is the pH of pure water?", "Answer": ["7","1","14","0"], "Correct": 0},
+		{"Question":"What process do plants use to make food?", "Answer": ["Respiration","Digestion","Photosynthesis","Evaporation"], "Correct": 2},
+		{"Question":"What unit is force measured in?", "Answer": ["Joules","Watts","Newtons","Pascals"], "Correct": 2}
+	]
+]}

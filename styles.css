@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: #1e3c72;
+}
+
+/* MAIN CARD (works for both pages) */
+.container {
+    background: #ffffff;
+    color: #333;
+    padding: 30px 40px;
+    width: 320px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 60px auto;
+}
+
+/* TITLE */
+.title {
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+/* FORM GROUPS (main menu only) */
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* DROPDOWNS */
+select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* START BUTTON */
+.start-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #2a5298;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background: #1e3c72;
+}
+
+/* QUIZ SPECIFIC STYLES */
+#question {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#answers button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #2a5298;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#answers button:hover {
+    background: #1e3c72;
+}
+
+#feedback {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#timer, #streak {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/*
+   STUDENT NOTE: ANSWER FEEDBACK EFFECTS
+   Flash colors when user answers
+*/
+
+.correct-flash {
+    animation: greenFlash 0.4s;
+}
+
+.wrong-flash {
+    animation: redFlash 0.4s;
+}
+
+@keyframes greenFlash {
+    0% { background-color: white; }
+    50% { background-color: #b6ffb6; }
+    100% { background-color: white; }
+}
+
+@keyframes redFlash {
+    0% { background-color: white; }
+    50% { background-color: #ffb6b6; }
+    100% { background-color: white; }
+}
+
+/* 
+   TIMER WARNING EFFECTS
+*/
+
+.timer-warning {
+    color: orange;
+    font-weight: bold;
+}
+
+.timer-danger {
+    color: red;
+    font-weight: bold;
+    animation: pulse 0.5s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
